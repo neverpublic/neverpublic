@@ -1,58 +1,41 @@
 
 <p align="center">
-  <img width="1200" alt="neverpublic" src="https://github.com/user-attachments/assets/13d3670b-0272-428e-b507-ca5f60246e76" />
+  <img width="100%" alt="neverpublic" src="https://github.com/user-attachments/assets/13d3670b-0272-428e-b507-ca5f60246e76" />
 </p>
 
-<p align="center">
-  <b>Independent Software & Game Developer</b>
-</p>
+### Overview
 
-<p align="center">
-  <i>Minimal mind. Private builds. Thoughtful code.</i>
-</p>
+Independent developer exploring software architecture, interactive worlds, and private systems.
 
 ---
 
-### 01 / Profile
+### Development Stack
 
-Independent developer focused on software development, Unreal Engine 5, and clean system architecture.
+![C++](https://img.shields.io/badge/C++-181818?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-181818?style=flat-square&logo=lua&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-181818?style=flat-square&logoColor=white)
 
-### 02 / Areas of Interest
+### Game Development
 
-- Unreal Engine 5 & Game Development
-- Backend Development
-- Automation & Private Tooling
-- Game & Server Architecture
-- Software Engineering
+![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-181818?style=for-the-badge&logo=unrealengine&logoColor=white)
 
-### 03 / Programming Languages
+C++ / Blueprints / Gameplay Systems
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,lua&theme=dark" alt="Programming Languages" />
+### Tools & Technologies
 
-C++ · Java · JavaScript · Lua · SQL
-
-### 04 / Game Development
-
-<img src="https://skillicons.dev/icons?i=unreal&theme=dark" alt="Unreal Engine" />
-
-Unreal Engine 5 · Blueprints · Gameplay Programming
-
-### 05 / Technologies & Tools
-
-<img src="https://skillicons.dev/icons?i=nodejs,discordjs,mysql,git,github,visualstudio,vscode&theme=dark" alt="Technologies and Tools" />
-
-Node.js · Discord.js · MySQL · Git · GitHub  
-Visual Studio · Visual Studio Code
-
-### 06 / Philosophy
-
-Build with purpose. Refine with precision.  
-Keep complexity invisible.
+![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs&logoColor=white)
+![Discord.js](https://img.shields.io/badge/Discord.js-181818?style=flat-square&logo=discord&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-181818?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-181818?style=flat-square)
 
 ---
 
 <p align="center">
-  <sub>Most active projects are intentionally kept private.</sub>
+  <sub>Most active projects remain private.</sub>
 </p>
 
 <p align="center">
