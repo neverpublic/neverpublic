@@ -1,3 +1,4 @@
+<img width="1200" height="223" alt="neverpublic-banner" src="https://github.com/user-attachments/assets/13d3670b-0272-428e-b507-ca5f60246e76" />
 
 <p align="center">
   <img src="./neverpublic-banner.png" width="100%" alt="neverpublic" />
