@@ -1,5 +1,7 @@
 
-<h1 align="center">neverpublic</h1>
+<p align="center">
+  <img src="./neverpublic-banner.png" width="100%" alt="neverpublic" />
+</p>
 
 <p align="center">
   Independent Software & Game Developer
